@@ -16,7 +16,7 @@
     "@types/node": "26.6.6",
     "husky": "^9.0.0",
     "lint-staged": "^17.0.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "semantic-release": "26.0.1",
     "semantic-release-cli": "5.4.6",
     "ts-node": "10.9.2",
