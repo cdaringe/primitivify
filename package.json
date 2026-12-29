@@ -11,8 +11,8 @@
     "@types/lodash": "4.17.28"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@types/node": "26.6.6",
     "husky": "^9.0.0",
     "lint-staged": "^17.0.0",
